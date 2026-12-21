@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pase al hueco</title>
+<meta name="claude:search" content="Juego de fútbol 3D para navegador, pensado para jugar con el móvil en horizontal con stick y botones táctiles; también con teclado o mando. Tiene partido rápido, copa, modo club con fichajes y entrenamiento, con dieciséis equipos inventados. Se ve como una retransmisión de estadio con menús de tiza y tarjeta amarilla. Simulador de fútbol clásico tipo arcade de los 2000.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#14241b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;900&family=Sofia+Sans+Semi+Condensed:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/juego.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="lienzo"></canvas>
+  <div id="hud" hidden>
+    <div id="marcador"><span id="m-a"></span><b id="m-g">0 - 0</b><span id="m-b"></span><time id="m-t">0:00</time></div>
+    <button id="b-pausa" aria-label="Pausa"><i></i><i></i></button>
+    <button id="b-ment"><small>Actitud</small><span id="t-ment">Equilibrado</span></button>
+    <p id="texto" aria-live="polite"></p>
+    <div id="abajo">
+      <div class="chapa" id="ch-yo"><span></span><i><b></b></i><u><b></b></u></div>
+      <canvas id="radar" width="264" height="172"></canvas>
+      <div class="chapa der" id="ch-el"><span></span></div>
+    </div>
+    <div id="tanda" hidden></div>
+  </div>
+  <div id="mandos" hidden></div>
+  <div id="cartel" hidden></div>
+  <div id="repe" hidden><b>Repetición</b><span>Toca para saltar</span></div>
+  <div id="menu"><section class="losa portada"><h1>Pase al<br>hueco</h1><p id="carga">Pintando las líneas del campo…</p></section></div>
+  <div id="telon"></div>
+</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
+<script type="module" src="js/main.js" onerror="document.getElementById('carga').textContent='No se ha podido cargar el motor 3D. Comprueba la conexión y recarga la página.'"></script>
+</body>
+</html>
